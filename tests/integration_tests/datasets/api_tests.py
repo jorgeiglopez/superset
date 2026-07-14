@@ -2778,7 +2778,7 @@ class TestDatasetApi(SupersetTestCase):
         assert response == {
             "errors": [
                 {
-                    "message": "Could not find a valid command to import file",
+                    "message": "Could not find a valid command to import the file",
                     "error_type": "GENERIC_COMMAND_ERROR",
                     "level": "warning",
                     "extra": {

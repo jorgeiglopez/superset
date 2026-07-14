@@ -67,7 +67,7 @@ class ImportThemesCommand(BaseCommand):
                 logger.exception("Error running import command")
                 raise
 
-        raise CommandInvalidError("Could not find a valid command to import file")
+        raise CommandInvalidError("Could not find a valid command to import the file")
 
     def validate(self) -> None:
         pass
