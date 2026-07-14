@@ -79,12 +79,12 @@ const targetValueValidator =
 
 const targetValueLeftValidator = targetValueValidator(
   (target: number, val: number) => target > val,
-  t('This value should be smaller than the right target value'),
+  t('This value should be smaller than the right value'),
 );
 
 const targetValueRightValidator = targetValueValidator(
   (target: number, val: number) => target < val,
-  t('This value should be greater than the left target value'),
+  t('This value should be greater than the left value'),
 );
 
 const isOperatorMultiValue = (operator?: Comparator) =>
